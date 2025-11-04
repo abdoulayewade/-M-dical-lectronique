@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified">
+
+  <xs:include schemaLocation="types-medicaux.xsd"/>
+
+  <!-- Prescription -->
+  <xs:complexType name="PrescriptionType">
+    <xs:sequence>
+      <xs:element name="medicament" type="xs:string"/>
+      <xs:element name="dosage" type="xs:string"/>
+      <xs:element name="posologie" type="xs:string"/>
+      <xs:element name="dureeJours" type="xs:integer"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- Consultation -->
+  <xs:complexType name="ConsultationType">
+    <xs:sequence>
+      <xs:element name="dateHeure" type="xs:dateTime"/>
+      <xs:element name="numPatient" type="PatientNumType"/>
+      <xs:element name="matriculeMedecin" type="MedMatriculeType"/>
+      <xs:element name="motif" type="xs:string"/>
+      <xs:element name="symptomes">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="symptome" type="xs:string" minOccurs="1" maxOccurs="10"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="diagnostic" type="xs:string"/>
+      <xs:element name="prescriptions" minOccurs="0">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="prescription" type="PrescriptionType" minOccurs="0" maxOccurs="unbounded"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="examensDemande" minOccurs="0">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="examen" type="ExamType" minOccurs="0" maxOccurs="unbounded"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="prochainRdv" type="xs:dateTime" minOccurs="0"/>
+    </xs:sequence>
+    <xs:attribute name="idConsult" type="ConsultIdType" use="required"/>
+  </xs:complexType>
+
+  <!-- Examen -->
+  <xs:complexType name="ExamenTypeFull">
+    <xs:sequence>
+      <xs:element name="dateRealisation" type="xs:date"/>
+      <xs:element name="numPatient" type="PatientNumType"/>
+      <xs:element name="resultats" type="xs:string"/>
+      <xs:element name="commentaires" type="xs:string" minOccurs="0"/>
+      <xs:element name="urgent" type="BoolType"/>
+    </xs:sequence>
+    <xs:attribute name="idExamen" type="ExamIdType" use="required"/>
+    <xs:attribute name="typeExamen" type="ExamType" use="required"/>
+  </xs:complexType>
+
+  <!-- Hospitalisation -->
+  <xs:complexType name="HospitalisationType">
+    <xs:sequence>
+      <xs:element name="numPatient" type="PatientNumType"/>
+      <xs:element name="dateAdmission" type="xs:dateTime"/>
+      <xs:element name="dateSortie" type="xs:dateTime" minOccurs="0"/>
+      <xs:element name="serviceChambre" type="xs:string"/>
+      <xs:element name="medecinResponsable" type="MedMatriculeType"/>
+      <xs:element name="motif" type="xs:string"/>
+      <xs:element name="notesQuotidiennes" minOccurs="0">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="note" type="xs:string" minOccurs="0" maxOccurs="unbounded"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+    <xs:attribute name="numAdmission" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <!-- racines -->
+  <xs:element name="consultations">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="consultation" type="ConsultationType" maxOccurs="unbounded"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="examens">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="examen" type="ExamenTypeFull" maxOccurs="unbounded"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="hospitalisations">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="hospitalisation" type="HospitalisationType" maxOccurs="unbounded"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

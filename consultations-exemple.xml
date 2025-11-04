@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hopital xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="hopital.xsd">
+
+  <consultations>
+    <consultation idConsult="CONS-20251020-0001">
+      <dateHeure>2025-10-20T09:30:00</dateHeure>
+      <numPatient>PAT-00000001</numPatient>
+      <matriculeMedecin>MED-00001</matriculeMedecin>
+      <motif>Douleurs thoraciques</motif>
+      <symptomes>
+        <symptome>Tachycardie</symptome>
+        <symptome>Essoufflement</symptome>
+      </symptomes>
+      <diagnostic>Suspicion angine</diagnostic>
+      <prescriptions>
+        <prescription>
+          <medicament>Aspirine</medicament>
+          <dosage>100 mg</dosage>
+          <posologie>1 fois par jour</posologie>
+          <dureeJours>7</dureeJours>
+        </prescription>
+      </prescriptions>
+      <examensDemande>
+        <examen>Analyse de sang</examen>
+        <examen>Radiographie</examen>
+      </examensDemande>
+      <prochainRdv>2025-10-27T10:00:00</prochainRdv>
+    </consultation>
+
+    <consultation idConsult="CONS-20251022-0002">
+      <dateHeure>2025-10-22T14:00:00</dateHeure>
+      <numPatient>PAT-00000002</numPatient>
+      <matriculeMedecin>MED-00002</matriculeMedecin>
+      <motif>Fièvre et maux de gorge</motif>
+      <symptomes>
+        <symptome>Fièvre</symptome>
+        <symptome>Maux de gorge</symptome>
+      </symptomes>
+      <diagnostic>Angine</diagnostic>
+      <prescriptions>
+        <prescription>
+          <medicament>Amoxicilline</medicament>
+          <dosage>500 mg</dosage>
+          <posologie>2 fois par jour</posologie>
+          <dureeJours>10</dureeJours>
+        </prescription>
+      </prescriptions>
+    </consultation>
+
+    <consultation idConsult="CONS-20250930-0003">
+      <dateHeure>2025-09-30T11:15:00</dateHeure>
+      <numPatient>PAT-00000003</numPatient>
+      <matriculeMedecin>MED-00003</matriculeMedecin>
+      <motif>Contrôle pédiatrique</motif>
+      <symptomes>
+        <symptome>Suivi croissance</symptome>
+      </symptomes>
+      <diagnostic>Normal</diagnostic>
+      <prescriptions/>
+    </consultation>
+
+    <consultation idConsult="CONS-20251001-0004">
+      <dateHeure>2025-10-01T08:45:00</dateHeure>
+      <numPatient>PAT-00000004</numPatient>
+      <matriculeMedecin>MED-00001</matriculeMedecin>
+      <motif>Suivi diabète</motif>
+      <symptomes>
+        <symptome>Fatigue</symptome>
+      </symptomes>
+      <diagnostic>Glycémie instable</diagnostic>
+      <prescriptions>
+        <prescription>
+          <medicament>Metformine</medicament>
+          <dosage>500 mg</dosage>
+          <posologie>2 fois par jour</posologie>
+          <dureeJours>30</dureeJours>
+        </prescription>
+      </prescriptions>
+    </consultation>
+  </consultations>
+
+</hopital>

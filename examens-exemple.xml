@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hopital xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="hopital.xsd">
+
+  <examens>
+    <examen idExamen="EXAM-20251021" typeExamen="Analyse de sang">
+      <dateRealisation>2025-10-21</dateRealisation>
+      <numPatient>PAT-00000001</numPatient>
+      <resultats>Hémoglobine 13.5 g/dL; Cholestérol total 190 mg/dL</resultats>
+      <commentaires>Prélèvement OK</commentaires>
+      <urgent>false</urgent>
+    </examen>
+
+    <examen idExamen="EXAM-20251022" typeExamen="Radiographie">
+      <dateRealisation>2025-10-22</dateRealisation>
+      <numPatient>PAT-00000001</numPatient>
+      <resultats>Pas d'anomalie thoracique majeure</resultats>
+      <urgent>false</urgent>
+    </examen>
+
+    <examen idExamen="EXAM-20250930" typeExamen="Échographie">
+      <dateRealisation>2025-09-30</dateRealisation>
+      <numPatient>PAT-00000004</numPatient>
+      <resultats>Rein droit légèrement augmenté</resultats>
+      <commentaires>Contrôle recommandé</commentaires>
+      <urgent>true</urgent>
+    </examen>
+  </examens>
+
+</hopital>

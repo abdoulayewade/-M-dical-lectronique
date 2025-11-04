@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified">
+
+  <xs:include schemaLocation="types-medicaux.xsd"/>
+
+  <!-- Personne à contacter -->
+  <xs:complexType name="ContactUrgenceType">
+    <xs:sequence>
+      <xs:element name="nom" type="xs:string"/>
+      <xs:element name="relation" type="xs:string"/>
+      <xs:element name="telephone" type="PhoneType"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- Patient -->
+  <xs:complexType name="PatientType">
+    <xs:sequence>
+      <xs:element name="nom" type="xs:string"/>
+      <xs:element name="prenom" type="xs:string"/>
+      <xs:element name="dateNaissance" type="xs:date"/>
+      <xs:element name="sexe" type="SexeType"/>
+      <xs:element name="identification" type="xs:string"/> <!-- CNI/passeport -->
+      <xs:element name="groupeSanguin" type="GroupeSanguinType"/>
+      <xs:element name="contactUrgence" type="ContactUrgenceType"/>
+      <xs:element name="allergies" minOccurs="0">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="allergie" type="xs:string" minOccurs="0" maxOccurs="unbounded"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="maladiesChroniques" minOccurs="0">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="maladie" type="xs:string" minOccurs="0" maxOccurs="unbounded"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+    <xs:attribute name="numPatient" type="PatientNumType" use="required"/>
+  </xs:complexType>
+
+  <!-- racine patients -->
+  <xs:element name="patients">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="patient" type="PatientType" maxOccurs="unbounded"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

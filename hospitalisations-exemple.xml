@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hopital xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="hopital.xsd">
+
+  <hospitalisations>
+    <hospitalisation numAdmission="ADM-20251010-001">
+      <numPatient>PAT-00000005</numPatient>
+      <dateAdmission>2025-10-10T16:20:00</dateAdmission>
+      <dateSortie>2025-10-15T10:00:00</dateSortie>
+      <serviceChambre>Chirurgie / Chambre 12B</serviceChambre>
+      <medecinResponsable>MED-00004</medecinResponsable>
+      <motif>Appendicectomie</motif>
+      <notesQuotidiennes>
+        <note>2025-10-11: Patient stable, alimentation orale reprise.</note>
+        <note>2025-10-12: Pansement propre.</note>
+      </notesQuotidiennes>
+    </hospitalisation>
+
+    <hospitalisation numAdmission="ADM-20250925-002">
+      <numPatient>PAT-00000001</numPatient>
+      <dateAdmission>2025-09-25T08:00:00</dateAdmission>
+      <serviceChambre>Cardiologie / Chambre 3A</serviceChambre>
+      <medecinResponsable>MED-00001</medecinResponsable>
+      <motif>Observation suite douleur thoracique</motif>
+      <notesQuotidiennes>
+        <note>2025-09-25: Monitorage continu.</note>
+      </notesQuotidiennes>
+    </hospitalisation>
+  </hospitalisations>
+
+</hopital>

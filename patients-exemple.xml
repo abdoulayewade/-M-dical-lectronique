@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hopital xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="hopital.xsd">
+
+  <patients>
+    <patient numPatient="PAT-00000001">
+      <nom>Diouf</nom>
+      <prenom>Amadou</prenom>
+      <dateNaissance>1985-04-12</dateNaissance>
+      <sexe>M</sexe>
+      <identification>AB1234567</identification>
+      <groupeSanguin>O+</groupeSanguin>
+      <contactUrgence>
+        <nom>Ndèye</nom>
+        <relation>Épouse</relation>
+        <telephone>+221771234567</telephone>
+      </contactUrgence>
+      <allergies>
+        <allergie>Penicilline</allergie>
+      </allergies>
+      <maladiesChroniques>
+        <maladie>Hypertension</maladie>
+      </maladiesChroniques>
+    </patient>
+
+    <patient numPatient="PAT-00000002">
+      <nom>Ba</nom>
+      <prenom>Fatou</prenom>
+      <dateNaissance>1994-09-02</dateNaissance>
+      <sexe>F</sexe>
+      <identification>CD9876543</identification>
+      <groupeSanguin>A+</groupeSanguin>
+      <contactUrgence>
+        <nom>Oumar</nom>
+        <relation>Frère</relation>
+        <telephone>771234568</telephone>
+      </contactUrgence>
+    </patient>
+
+    <patient numPatient="PAT-00000003">
+      <nom>Sarr</nom>
+      <prenom>Marie</prenom>
+      <dateNaissance>2010-06-21</dateNaissance>
+      <sexe>F</sexe>
+      <identification>PP445566</identification>
+      <groupeSanguin>B+</groupeSanguin>
+      <contactUrgence>
+        <nom>Coumba</nom>
+        <relation>Mère</relation>
+        <telephone>772345678</telephone>
+      </contactUrgence>
+      <allergies/>
+    </patient>
+
+    <patient numPatient="PAT-00000004">
+      <nom>Ndoye</nom>
+      <prenom>Ousmane</prenom>
+      <dateNaissance>1978-12-01</dateNaissance>
+      <sexe>M</sexe>
+      <identification>CNI998877</identification>
+      <groupeSanguin>AB-</groupeSanguin>
+      <contactUrgence>
+        <nom>Seynabou</nom>
+        <relation>Fille</relation>
+        <telephone>770112233</telephone>
+      </contactUrgence>
+      <maladiesChroniques>
+        <maladie>Diabète</maladie>
+      </maladiesChroniques>
+    </patient>
+
+    <patient numPatient="PAT-00000005">
+      <nom>Gueye</nom>
+      <prenom>Cheikh</prenom>
+      <dateNaissance>1965-03-10</dateNaissance>
+      <sexe>M</sexe>
+      <identification>PP112233</identification>
+      <groupeSanguin>O-</groupeSanguin>
+      <contactUrgence>
+        <nom>Adama</nom>
+        <relation>Épouse</relation>
+        <telephone>+221768998877</telephone>
+      </contactUrgence>
+      <allergies>
+        <allergie>Latex</allergie>
+      </allergies>
+    </patient>
+  </patients>
+
+</hopital>

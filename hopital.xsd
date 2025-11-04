@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified">
+
+  <xs:include schemaLocation="types-medicaux.xsd"/>
+  <xs:include schemaLocation="patients.xsd"/>
+  <xs:include schemaLocation="personnel.xsd"/>
+  <xs:include schemaLocation="soins.xsd"/>
+
+  <!-- Racine globale (regroupe tout) -->
+  <xs:element name="hopital">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="patients" minOccurs="0"/>
+        <xs:element ref="personnel" minOccurs="0"/>
+        <xs:element ref="consultations" minOccurs="0"/>
+        <xs:element ref="examens" minOccurs="0"/>
+        <xs:element ref="hospitalisations" minOccurs="0"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>
